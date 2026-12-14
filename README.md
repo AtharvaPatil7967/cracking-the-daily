@@ -117,6 +117,7 @@ One DSA problem a day to engineer a better career. My daily commitment to master
 | [0141-linked-list-cycle](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/0160-intersection-of-two-linked-lists) |
+| [0771-jewels-and-stones](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/0771-jewels-and-stones) |
 | [1512-number-of-good-pairs](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/1512-number-of-good-pairs) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2540-minimum-common-value](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/2540-minimum-common-value) |
@@ -303,6 +304,7 @@ One DSA problem a day to engineer a better career. My daily commitment to master
 | [0557-reverse-words-in-a-string-iii](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0680-valid-palindrome-ii](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/0680-valid-palindrome-ii) |
 | [0709-to-lower-case](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/0709-to-lower-case) |
+| [0771-jewels-and-stones](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/0771-jewels-and-stones) |
 | [1021-remove-outermost-parentheses](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/1021-remove-outermost-parentheses) |
 | [1108-defanging-an-ip-address](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/1108-defanging-an-ip-address) |
 | [1221-split-a-string-in-balanced-strings](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/1221-split-a-string-in-balanced-strings) |
