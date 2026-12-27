@@ -22,6 +22,7 @@ One DSA problem a day to engineer a better career. My daily commitment to master
 | [2965-find-missing-and-repeated-values](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/2965-find-missing-and-repeated-values) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
+| [3894-traffic-signal-color](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/3894-traffic-signal-color) |
 ## Array
 |  |
 | ------- |
@@ -314,10 +315,12 @@ One DSA problem a day to engineer a better career. My daily commitment to master
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2000-reverse-prefix-of-word](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/2000-reverse-prefix-of-word) |
 | [3110-score-of-a-string](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/3110-score-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/1910-remove-all-occurrences-of-a-substring) |
+| [3894-traffic-signal-color](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/3894-traffic-signal-color) |
 ## Bracket Sequences
 |  |
 | ------- |
