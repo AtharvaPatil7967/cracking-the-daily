@@ -10,6 +10,7 @@ One DSA problem a day to engineer a better career. My daily commitment to master
 | [0013-roman-to-integer](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/0050-powx-n) |
 | [0069-sqrtx](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/0069-sqrtx) |
+| [0258-add-digits](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/0258-add-digits) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0507-perfect-number](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/0507-perfect-number) |
@@ -320,6 +321,7 @@ One DSA problem a day to engineer a better career. My daily commitment to master
 ## Simulation
 |  |
 | ------- |
+| [0258-add-digits](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/0258-add-digits) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [3894-traffic-signal-color](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/3894-traffic-signal-color) |
 ## Bracket Sequences
@@ -347,4 +349,8 @@ One DSA problem a day to engineer a better career. My daily commitment to master
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/0014-longest-common-prefix) |
+## Number Theory
+|  |
+| ------- |
+| [0258-add-digits](https://github.com/AtharvaPatil7967/cracking-the-daily/tree/master/0258-add-digits) |
 <!---LeetCode Topics End-->
